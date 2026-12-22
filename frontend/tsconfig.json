@@ -22,6 +22,6 @@
       "@app/*": ["ts/*"]
     }
   },
-  "include": ["types/**/*.ts", "components/**/*.ts", "ts/**/*.ts"],
+  "include": ["types/**/*.ts", "components/**/*.ts", "ts/**/*.ts", "temp/**/*.ts"],
   "exclude": ["node_modules", "dist"]
 }

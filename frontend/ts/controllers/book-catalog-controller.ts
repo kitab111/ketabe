@@ -3,8 +3,9 @@ import { showToastNotification } from '@components/toast-notification';
 import type { Book, BookFilterValue } from '@types-app/book';
 import { extractApiErrorMessage } from '@app/api/api-client';
 import { getBooks } from '@app/api/book-api';
-import { escapeHtmlText } from '@app/dom/html-escaping';
 import { storefrontState } from '@app/state/storefront-state';
+// TEMPORARY: Remove mockBooks import and fallback once the backend API is connected.
+import { mockBooks } from '../../temp/mock-books';
 
 export function filterBooksInMemory(
   books: Book[],
@@ -43,17 +44,16 @@ export function renderBookCatalog(): void {
 }
 
 export async function loadBooksFromApi(): Promise<void> {
-  const bookGridElement = document.getElementById('bookGrid');
-
   try {
     storefrontState.books = await getBooks();
     renderBookCatalog();
   } catch (error) {
-    const errorMessage = extractApiErrorMessage(error, 'تعذّر تحميل الكتب من الخادم.');
-    if (bookGridElement) {
-      bookGridElement.innerHTML = `<div class="empty">${escapeHtmlText(errorMessage)}</div>`;
-    }
-    showToastNotification(errorMessage);
+    console.warn(
+      extractApiErrorMessage(error, 'Backend API unreachable — using temporary mock books.')
+    );
+    storefrontState.books = mockBooks.map((book) => ({ ...book }));
+    renderBookCatalog();
+    showToastNotification('عرض بيانات تجريبية مؤقتة');
   }
 }
 
