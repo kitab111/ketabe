@@ -6,6 +6,7 @@ const currentDirectory = path.dirname(fileURLToPath(import.meta.url));
 const htmlDirectory = path.resolve(currentDirectory, 'html');
 
 export default defineConfig({
+  base: process.env.VITE_BASE_PATH || './',
   root: htmlDirectory,
   envDir: currentDirectory,
   server: {
