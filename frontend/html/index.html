@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#66734f">
+  <meta name="description" content="مكتبة كتابي في لبنان — كتب جديدة ومستعملة بحالات موضحة بكل شفافية، مع خدمة تأمين الكتب حسب الطلب.">
+  <meta property="og:title" content="كتابي | مكتبة لكل حكاية">
+  <meta property="og:description" content="اكتشف رواياتك المفضلة، وابحث عن كتابك القادم، واطلبه مباشرة عبر واتساب.">
+  <meta property="og:type" content="website">
+  <title>كتابي | مكتبة لكل حكاية</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/hero.css">
+  <link rel="stylesheet" href="../css/catalog.css">
+  <link rel="stylesheet" href="../css/promo-banner.css">
+  <link rel="stylesheet" href="../css/book-request.css">
+  <link rel="stylesheet" href="../css/modal.css">
+  <link rel="stylesheet" href="../css/footer.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="home">
+  <div class="topline" id="offerBar">مرحباً بك في كتابي — حكاية جديدة تنتظرك بين الصفحات</div>
+
+  <header>
+    <div class="nav">
+      <div id="headerLogoMount"></div>
+      <nav class="navlinks">
+        <a data-nav-filter="all">تصفّح الكتب</a>
+        <a data-nav-filter="used">المستعملة</a>
+        <a data-nav-filter="new">الجديدة</a>
+        <a href="#request">اطلب كتاباً</a>
+      </nav>
+      <div class="navactions">
+        <div id="searchButtonMount"></div>
+        <button class="btn" id="openCartBtn" type="button">السلة <span id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">مساحة صغيرة لعوالم لا تنتهي</div>
+        <h1>كل كتاب،<br>حكاية تستحق أن تُروى.</h1>
+        <p>أهلاً بك في مكتبة كتابي. اكتشف رواياتك المفضلة، وابحث عن كتابك القادم، وإن لم تجده بين رفوفنا فاطلبه وسنعمل على تأمينه لك.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#books">اكتشف الكتب</a>
+          <a class="btn outline" href="#request">اطلب كتاباً غير متوفر</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <span class="flower one">✿ ✿</span>
+        <span class="flower two">✿</span>
+        <div class="book-stack">
+          <div class="book">لكل كتاب<br>موعد مع<br>قارئه</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="books">
+      <div class="sectionhead">
+        <div>
+          <div class="eyebrow">رفوف كتابي</div>
+          <h2>تصفّح مجموعتنا</h2>
+          <p>كتب جديدة ومستعملة بحالات موضّحة بكل شفافية.</p>
+        </div>
+        <input class="search" id="search" placeholder="ابحث عن كتاب أو مؤلف...">
+      </div>
+      <div class="filters">
+        <button class="filter active" type="button" data-filter="all">كل الكتب</button>
+        <button class="filter" type="button" data-filter="new">كتب جديدة</button>
+        <button class="filter" type="button" data-filter="used">كتب مستعملة</button>
+      </div>
+      <div class="grid" id="bookGrid"></div>
+    </section>
+
+    <div class="banner" id="promo">
+      <div>
+        <div class="eyebrow">خدمة من كتابي</div>
+        <h2>لم تجد كتابك؟ سنبحث عنه لك.</h2>
+        <p>أرسل طلبك بالكتاب الذي ترغب به، وسنتواصل معك لتأكيد إمكانية تأمينه.</p>
+      </div>
+      <a class="btn" href="#request">اطلب كتابك</a>
+    </div>
+
+    <section class="section" id="request">
+      <div class="requestbox">
+        <div>
+          <div class="eyebrow">خدمة تأمين الكتب</div>
+          <h2>كتابك الذي تبحث عنه</h2>
+          <p>اكتب اسم الكتاب والمؤلف ورقم التواصل. لا يُعدّ الطلب حجزاً مؤكداً؛ سنتواصل معك أولاً لتأكيد التوافر والسعر والمدة.</p>
+        </div>
+        <form id="requestForm" class="formgrid"></form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footinner">
+      <div>
+        <div id="footerLogoMount"></div>
+        <p>نلتقي بين صفحات الكتب.</p>
+      </div>
+      <div>
+        <strong>تواصل معنا</strong>
+        <p>هاتف وواتساب: <a href="https://wa.me/96181889264" target="_blank" rel="noopener" dir="ltr">+961 81 889 264</a></p>
+        <p>لبنان</p>
+      </div>
+      <div>
+        <strong>روابط سريعة</strong>
+        <p><a href="#books">الكتب</a> · <a href="#request">اطلب كتاباً</a> · <a href="./cart.html">السلة</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="adminfab" id="adminBtn" type="button">⚙ إدارة المكتبة</button>
+  <div class="toast" id="toast">تمت الإضافة إلى السلة</div>
+  <div id="modalsContainer"></div>
+
+  <script type="module" src="../ts/main.ts"></script>
+</body>
+</html>

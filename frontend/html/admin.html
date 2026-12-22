@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#66734f">
+  <title>لوحة الإدارة | كتابي</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/modal.css">
+  <link rel="stylesheet" href="../css/footer.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="admin">
+  <header>
+    <div class="nav">
+      <div id="headerLogoMount"></div>
+      <nav class="navlinks">
+        <a href="./index.html#books">الكتب</a>
+        <a href="./cart.html">السلة</a>
+      </nav>
+      <div class="navactions">
+        <a class="btn outline" href="./index.html">العودة للمتجر</a>
+        <span class="btn">السلة <span id="cartCount">0</span></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-panel">
+      <div class="panelhead">
+        <h2>لوحة إدارة كتابي</h2>
+      </div>
+      <div id="adminPageMount"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footinner">
+      <div>
+        <div id="footerLogoMount"></div>
+        <p>نلتقي بين صفحات الكتب.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script type="module" src="../ts/main.ts"></script>
+</body>
+</html>

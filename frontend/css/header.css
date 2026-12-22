@@ -1,0 +1,57 @@
+.topline {
+  background: var(--olive-dark);
+  color: #fff;
+  text-align: center;
+  padding: 8px 14px;
+  font-size: 13px;
+}
+
+.topline button {
+  background: transparent;
+  border: 0;
+  color: #fff;
+  text-decoration: underline;
+  margin-right: 8px;
+}
+
+header {
+  background: rgba(255, 253, 248, 0.96);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(10px);
+}
+
+.nav {
+  max-width: 1180px;
+  margin: auto;
+  padding: 14px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.navlinks {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+
+.navlinks a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.navlinks a:hover {
+  color: var(--olive);
+}
+
+.navactions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}

@@ -1,0 +1,33 @@
+.banner {
+  background: var(--olive-dark);
+  color: #fff;
+  border-radius: 20px;
+  padding: 28px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 12px 0 30px;
+}
+
+.banner .eyebrow {
+  color: #d8dfc8;
+}
+
+.banner h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 28px;
+}
+
+.banner p {
+  margin: 4px 0 0;
+  color: #e5e6d9;
+}
+
+.banner .btn {
+  background: #f4ead8;
+  color: var(--olive-dark);
+  white-space: nowrap;
+  text-decoration: none;
+}

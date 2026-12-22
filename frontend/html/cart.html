@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#66734f">
+  <title>سلة الطلبات | كتابي</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/modal.css">
+  <link rel="stylesheet" href="../css/footer.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="cart">
+  <header>
+    <div class="nav">
+      <div id="headerLogoMount"></div>
+      <nav class="navlinks">
+        <a href="./index.html#books">تصفّح الكتب</a>
+        <a href="./index.html#request">اطلب كتاباً</a>
+      </nav>
+      <div class="navactions">
+        <a class="btn outline" href="./index.html">العودة للمتجر</a>
+        <span class="btn">السلة <span id="cartCount">0</span></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-panel">
+      <div class="panelhead">
+        <h2>سلة طلباتك</h2>
+      </div>
+      <div id="cartPageMount"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footinner">
+      <div>
+        <div id="footerLogoMount"></div>
+        <p>نلتقي بين صفحات الكتب.</p>
+      </div>
+      <div>
+        <strong>تواصل معنا</strong>
+        <p>هاتف وواتساب: <a href="https://wa.me/96181889264" target="_blank" rel="noopener" dir="ltr">+961 81 889 264</a></p>
+        <p>لبنان</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script type="module" src="../ts/main.ts"></script>
+</body>
+</html>

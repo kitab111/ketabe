@@ -1,0 +1,19 @@
+.requestbox {
+  background: #e9e4d7;
+  border-radius: 22px;
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 28px;
+}
+
+.requestbox h2 {
+  font-family: Georgia, serif;
+  color: var(--olive-dark);
+  font-size: 29px;
+  margin: 0;
+}
+
+.requestbox p {
+  color: var(--muted);
+}

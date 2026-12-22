@@ -1,0 +1,105 @@
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .navlinks {
+    gap: 12px;
+  }
+
+  .hero {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 650px) {
+  .nav {
+    padding: 11px 15px;
+  }
+
+  .navlinks {
+    display: none;
+  }
+
+  .brand strong {
+    font-size: 23px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 35px;
+  }
+
+  .hero-art {
+    min-height: 260px;
+    grid-row: 1;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 11px;
+  }
+
+  .cover {
+    height: 180px;
+  }
+
+  .details {
+    padding: 11px;
+  }
+
+  .details h3 {
+    font-size: 13px;
+  }
+
+  .price {
+    font-size: 17px;
+  }
+
+  .smallbtn {
+    padding: 7px 9px;
+  }
+
+  .sectionhead {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .search {
+    width: 100%;
+  }
+
+  .banner {
+    padding: 22px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .requestbox {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .formgrid {
+    grid-template-columns: 1fr;
+  }
+
+  .field.full {
+    grid-column: auto;
+  }
+
+  .adminfab {
+    bottom: 12px;
+    left: 12px;
+  }
+
+  .panel,
+  .page-panel {
+    padding: 15px;
+    margin: 8px auto;
+  }
+}
